@@ -1,0 +1,7 @@
+customer_id,name,city,age
+1,Alice,Boston,25
+2,Bob,Chicago,32
+3,Charlie,,28
+2,Bob,Chicago,32
+4,Diana,boston,41
+5,Evan,Seattle,unknown
